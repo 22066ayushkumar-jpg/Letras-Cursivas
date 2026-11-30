@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Traductor de Código Morse — Texto a Morse y Morse a Texto con Sonido</title>
+<meta name="description" content="Traductor de código Morse gratis: texto a Morse y Morse a texto al instante, con sonido real, velocidad ajustable, juego para aprender de oído y tablas completas (27 letras con Ñ, 10 números y 20 signos).">
+<meta name="theme-color" content="#6d28d9">
+<link rel="canonical" href="https://letrascursivas.es/codigo-morse.html">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<!-- OG tags for social sharing -->
+<meta property="og:title" content="Traductor de Código Morse — Texto ↔ Morse con Sonido">
+<meta property="og:description" content="Convierte texto a código Morse y descifra Morse a texto, con sonido real, lámpara, velocidad ajustable y juego para aprender de oído. Gratis.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://letrascursivas.es/codigo-morse.html">
+<meta property="og:image" content="https://letrascursivas.es/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Traductor de código Morse con sonido: texto a Morse y Morse a texto">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Letras Cursivas">
+<!-- Twitter Card tags -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Traductor de Código Morse con Sonido | Texto ↔ Morse">
+<meta name="twitter:description" content="Texto a Morse y Morse a texto al instante, con audio real y práctica de oído.">
+<meta name="twitter:image" content="https://letrascursivas.es/og-image.png">
+<meta name="twitter:image:alt" content="Traductor de código Morse con sonido: texto a Morse y Morse a texto">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon-180.png">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="styles.css">
+<!-- JSON-LD Schema Markup -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://letrascursivas.es/codigo-morse.html#webpage",
+      "url": "https://letrascursivas.es/codigo-morse.html",
+      "name": "Traductor de Código Morse — Texto a Morse y Morse a Texto con Sonido",
+      "description": "Traductor de código Morse gratis: texto a Morse y Morse a texto al instante, con sonido real, velocidad ajustable, juego para aprender de oído y tablas completas (27 letras con Ñ, 10 números y 20 signos).",
+      "inLanguage": "es",
+      "isPartOf": {
+        "@id": "https://letrascursivas.es/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://letrascursivas.es/codigo-morse.html#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://letrascursivas.es/codigo-morse.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Generador de Letras Cursivas",
+          "item": "https://letrascursivas.es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Traductor de código morse",
+          "item": "https://letrascursivas.es/codigo-morse.html"
+        }
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://letrascursivas.es/codigo-morse.html#app",
+      "name": "Traductor de Código Morse",
+      "url": "https://letrascursivas.es/codigo-morse.html",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "inLanguage": "es",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "description": "Traductor de código Morse gratis: texto a Morse y Morse a texto al instante, con sonido real, velocidad ajustable, juego para aprender de oído y tablas completas (27 letras con Ñ, 10 números y 20 signos)."
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://letrascursivas.es/codigo-morse.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cómo se escribe SOS en código Morse?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SOS en código Morse es ... --- ...: tres puntos, tres rayas y tres puntos. Es la señal internacional de socorro, elegida en 1906 porque es corta, rítmica e inconfundible, no porque las letras formen unas siglas. Escríbela en el traductor de arriba y pulsa «Reproducir» para oír su ritmo exacto."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto dura un punto y cuánto dura una raya?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Un punto (dit) dura 1 unidad de tiempo y una raya (dah) dura 3 unidades. Entre los símbolos de una misma letra hay una pausa de 1 unidad, entre letras de 3 unidades y entre palabras de 7. A 20 palabras por minuto (PPM), una unidad son 60 milisegundos; este traductor usa esa regla estándar y te deja cambiar la velocidad de 5 a 30 PPM."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿La Ñ tiene código Morse?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí: la Ñ es --.-- y está en la tabla completa de esta página. Las vocales acentuadas no tienen código propio: se escriben sin tilde, así que Á se traduce como A (.-), É como E (.) y así con todas. El traductor hace ese cambio solo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo separo las letras y las palabras en código Morse?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Las letras de una palabra se separan con un espacio y las palabras con una barra (/). Por ejemplo, HOLA MUNDO es .... --- .-.. .- / -- ..- -. -.. ---. Sin esa separación, el código no se puede descifrar: .... es la H, pero sin espacios no sabrías dónde termina una letra y empieza otra."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo descifro código Morse a texto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pulsa «Morse → Texto», pega los puntos y las rayas en el cuadro (un espacio entre letras, / entre palabras) y la traducción aparece al instante. También puedes escribir el código a mano con los botones de punto y raya, o con la tecla de telégrafo: una pulsación corta es un punto y una larga es una raya. Si un grupo no corresponde a ningún carácter, verás un «?» en su lugar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo escuchar el código Morse con sonido real?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí: pulsa «Reproducir sonido» y oirás los pitidos con la cadencia auténtica (raya = 3 veces un punto), mientras la lámpara parpadea al ritmo de la señal. Puedes cambiar la velocidad (5–30 PPM) y el tono (400–1000 Hz). Funciona en el móvil y en el ordenador, y con «Descargar .wav» guardas el audio para practicar sin conexión."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Todavía se usa el código Morse hoy en día?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Lo usan las balizas de aviación (cada aeropuerto emite su identificador en Morse), los radioaficionados, algunos servicios militares y de emergencias, y millones de personas lo aprenden en los scouts, para resolver acertijos y juegos de escape, o para enviar mensajes secretos entre amigos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo descargar el resultado?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, de dos formas: «Descargar .txt» guarda el texto o el código Morse en un archivo de texto, y «Descargar .wav» guarda el sonido real de tu mensaje en audio, con la velocidad y el tono que hayas elegido. Todo se genera en tu navegador: nada se sube a ningún servidor."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- /JSON-LD Schema Markup -->
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap wide topbar-inner">
+    <a href="/" class="brand" aria-label="Inicio"><img src="icon.svg" alt="" width="28" height="28"><span>Letras Cursivas</span></a>
+    <nav class="nav">
+      <a href="/">Cursivas</a>
+      <a href="letras-goticas.html">Góticas</a>
+      <a href="letras-goticas-cursivas.html">Góticas Cursivas</a>
+      <a href="letra-bonita.html">Bonitas</a>
+      <a href="fuentes-de-letras.html">Fuentes de letras</a>
+      <a href="nombres-para-free-fire.html">Nombres FF</a>
+      <a href="simbolos-para-copiar-y-pegar.html">Símbolos</a>
+      <a href="#abecedario">Abecedario</a>
+      <a href="#como-usar">Cómo usar</a>
+      <a href="#faq">Preguntas</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero wrap">
+<p class="crumb"><a href="/">Letras cursivas</a> › Traductor de código morse</p>
+<h1>Traductor de Código Morse — Texto a Morse y Morse a Texto con Sonido</h1>
+<p class="lead">Convierte cualquier texto en código Morse y descifra Morse a texto al instante. Escucha el resultado con <strong>sonido real</strong> (punto = pitido corto, raya = pitido largo), ajusta la velocidad y el tono, copia o descarga el audio en WAV, y aprende de oído con el juego de práctica. Gratis, sin registro, todo en tu navegador.</p>
+</section>
+
+<section class="wrap content">
+<style>
+.morse-box{background:var(--card,#f6f3ff);border:1px solid #e3dcfb;border-radius:16px;padding:20px;margin:16px 0}
+.morse-box label{font-weight:600;display:block;margin:10px 0 6px}
+.morse-box textarea{width:100%;padding:12px;border-radius:10px;border:1px solid #c9c2e8;font-size:1.05rem;box-sizing:border-box;font-family:inherit}
+.morse-dir{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.m-dir{background:#fff;color:#6d28d9;border:1px solid #6d28d9;border-radius:8px;padding:9px 15px;cursor:pointer;font-weight:600}
+.m-dir.active{background:#6d28d9;color:#fff}
+.m-dir.swap{padding:9px 12px}
+.morse-out{background:#fff;border:1px solid #e3dcfb;border-radius:12px;padding:14px 16px;margin-top:8px;font-size:1.25rem;letter-spacing:.06em;word-break:break-word;min-height:3.2em}
+.morse-controls{display:flex;gap:18px;flex-wrap:wrap;align-items:center;margin-top:14px}
+.morse-controls label{margin:0;font-weight:600;display:flex;align-items:center;gap:8px}
+.morse-lamp{display:inline-block;width:22px;height:22px;border-radius:50%;background:#d8d2ea;border:2px solid #b9aede0;vertical-align:middle;margin-right:6px}
+.morse-lamp.on{background:#facc15;border-color:#eab308;box-shadow:0 0 16px 4px rgba(250,204,21,.7)}
+.morse-tap{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.m-tap{background:#fff;color:#6d28d9;border:1px solid #6d28d9;border-radius:8px;padding:8px 13px;cursor:pointer;font-weight:600}
+.m-tap.key{background:#ede9fe}
+.m-tap.pressed{background:#6d28d9;color:#fff}
+.morse-box .conv-row button:disabled{opacity:.45;cursor:default}
+.quiz-box{background:#fff;border:1px solid #e3dcfb;border-radius:12px;padding:16px;margin:14px 0}
+.quiz-opts{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
+.quiz-opt{width:64px;height:64px;font-size:1.5rem;font-weight:700;border-radius:12px;border:2px solid #6d28d9;background:#fff;color:#6d28d9;cursor:pointer}
+.quiz-opt.correct{background:#16a34a;border-color:#16a34a;color:#fff}
+.quiz-opt.wrong{background:#dc2626;border-color:#dc2626;color:#fff}
+.quiz-opt:disabled{cursor:default}
+.example-chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.example-chips button{background:#ede9fe;border:1px solid #c9c2e8;border-radius:20px;padding:6px 14px;cursor:pointer;font-weight:600;color:#4c1d95}
+code{background:#ede9fe;border-radius:4px;padding:1px 5px}
+td code{font-size:1rem;letter-spacing:.08em}
+</style>
+<div class="morse-box" id="traductor">
+  <div class="morse-dir">
+    <button type="button" id="dir-t2m" class="m-dir active">Texto → Morse</button>
+    <button type="button" id="btn-swap" class="m-dir swap" title="Cambiar de dirección">⇄</button>
+    <button type="button" id="dir-m2t" class="m-dir">Morse → Texto</button>
+  </div>
+  <label for="morse-in">Tu mensaje</label>
+  <textarea id="morse-in" rows="3">HOLA MUNDO</textarea>
+  <div class="morse-tap" id="tap-row" style="display:none">
+    <button type="button" id="tap-dot" class="m-tap">· Punto</button>
+    <button type="button" id="tap-dash" class="m-tap">— Raya</button>
+    <button type="button" id="tap-letter" class="m-tap">Espacio · letra</button>
+    <button type="button" id="tap-word" class="m-tap">/ Palabra</button>
+    <button type="button" id="tap-key" class="m-tap key">Tecla de telégrafo (mantén pulsado)</button>
+    <button type="button" id="tap-back" class="m-tap">⌫ Borrar</button>
+  </div>
+  <label>Resultado</label>
+  <div id="morse-out" class="morse-out">.... --- .-.. .- / -- ..- -. -.. ---</div>
+  <p id="morse-stats" class="conv-stats"></p>
+  <div class="morse-controls">
+    <span><span id="morse-lamp" class="morse-lamp"></span><span id="morse-lamp-state">○ en espera</span></span>
+    <label>Velocidad <input type="range" id="morse-wpm" min="5" max="30" value="18"> <span id="morse-wpm-val">18 PPM</span></label>
+    <label>Tono <input type="range" id="morse-tone" min="400" max="1000" step="50" value="600"> <span id="morse-tone-val">600 Hz</span></label>
+  </div>
+  <div class="conv-row">
+    <button type="button" id="btn-play">▶ Reproducir sonido</button>
+    <button type="button" id="btn-stop" class="alt" disabled>■ Detener</button>
+    <button type="button" id="btn-copy" class="alt">Copiar</button>
+    <button type="button" id="btn-txt" class="alt">Descargar .txt</button>
+    <button type="button" id="btn-wav" class="alt">Descargar .wav</button>
+    <button type="button" id="btn-clear" class="alt">Limpiar</button>
+  </div>
+  <p class="conv-note">Ejemplos rápidos — pulsa uno para probarlo:</p>
+  <div class="example-chips">
+    <button type="button" data-example="SOS">SOS</button>
+    <button type="button" data-example="HOLA MUNDO">HOLA MUNDO</button>
+    <button type="button" data-example="TE QUIERO">TE QUIERO</button>
+    <button type="button" data-example="FELIZ CUMPLEAÑOS">FELIZ CUMPLEAÑOS</button>
+    <button type="button" data-example="BUENOS DÍAS">BUENOS DÍAS</button>
+    <button type="button" data-example="AYUDA">AYUDA</button>
+  </div>
+</div>
+
+<h2>¿Qué es el código Morse?</h2>
+<p>El código Morse es un sistema para codificar texto con dos señales: un <strong>punto</strong> (pitido corto) y una <strong>raya</strong> (pitido largo). Lo desarrollaron Samuel Morse y Alfred Vail en las décadas de 1830 y 1840 para el telégrafo eléctrico, y permitió enviar mensajes entre continentes mucho antes de que existiera el teléfono. Cada letra, cada número y los signos de puntuación más comunes tienen su propio patrón de puntos y rayas. Las letras se separan con un espacio y las palabras con una barra (/). El ejemplo más famoso es SOS: <code>... --- ...</code>.</p>
+<p>La era del telégrafo terminó, pero el código sigue vivo: lo usan las balizas de aviación, los radioaficionados y los servicios de emergencia, y millones de personas lo aprenden cada año en los scouts, para resolver acertijos y juegos de escape, o simplemente para enviarse mensajes secretos.</p>
+
+<h2>Frases famosas en código Morse</h2>
+<p>Los mensajes que más busca la gente, ya traducidos. Pulsa «Copiar» para llevártelo o «Probar» para cargarlo en el traductor y escucharlo:</p>
+<table>
+<thead><tr><th>Frase</th><th>Código Morse</th><th></th></tr></thead>
+<tbody>
+<tr><td><strong>SOS</strong></td><td><code>... --- ...</code></td><td><button type="button" data-copy-text="... --- ...">Copiar</button> <button type="button" data-example="SOS">Probar</button></td></tr>
+<tr><td><strong>TE QUIERO</strong></td><td><code>- . / --.- ..- .. . .-. ---</code></td><td><button type="button" data-copy-text="- . / --.- ..- .. . .-. ---">Copiar</button> <button type="button" data-example="TE QUIERO">Probar</button></td></tr>
+<tr><td><strong>TE AMO</strong></td><td><code>- . / .- -- ---</code></td><td><button type="button" data-copy-text="- . / .- -- ---">Copiar</button> <button type="button" data-example="TE AMO">Probar</button></td></tr>
+<tr><td><strong>HOLA MUNDO</strong></td><td><code>.... --- .-.. .- / -- ..- -. -.. ---</code></td><td><button type="button" data-copy-text=".... --- .-.. .- / -- ..- -. -.. ---">Copiar</button> <button type="button" data-example="HOLA MUNDO">Probar</button></td></tr>
+<tr><td><strong>FELIZ CUMPLEAÑOS</strong></td><td><code>..-. . .-.. .. --.. / -.-. ..- -- .--. .-.. . .- --.-- --- ...</code></td><td><button type="button" data-copy-text="..-. . .-.. .. --.. / -.-. ..- -- .--. .-.. . .- --.-- --- ...">Copiar</button> <button type="button" data-example="FELIZ CUMPLEAÑOS">Probar</button></td></tr>
+<tr><td><strong>BUENOS DÍAS</strong></td><td><code>-... ..- . -. --- ... / -.. .. .- ...</code></td><td><button type="button" data-copy-text="-... ..- . -. --- ... / -.. .. .- ...">Copiar</button> <button type="button" data-example="BUENOS DÍAS">Probar</button></td></tr>
+<tr><td><strong>BUENAS NOCHES</strong></td><td><code>-... ..- . -. .- ... / -. --- -.-. .... . ...</code></td><td><button type="button" data-copy-text="-... ..- . -. .- ... / -. --- -.-. .... . ...">Copiar</button> <button type="button" data-example="BUENAS NOCHES">Probar</button></td></tr>
+<tr><td><strong>AYUDA</strong></td><td><code>.- -.-- ..- -.. .-</code></td><td><button type="button" data-copy-text=".- -.-- ..- -.. .-">Copiar</button> <button type="button" data-example="AYUDA">Probar</button></td></tr>
+<tr><td><strong>GRACIAS</strong></td><td><code>--. .-. .- -.-. .. .- ...</code></td><td><button type="button" data-copy-text="--. .-. .- -.-. .. .- ...">Copiar</button> <button type="button" data-example="GRACIAS">Probar</button></td></tr>
+<tr><td><strong>HASTA LUEGO</strong></td><td><code>.... .- ... - .- / .-.. ..- . --. ---</code></td><td><button type="button" data-copy-text=".... .- ... - .- / .-.. ..- . --. ---">Copiar</button> <button type="button" data-example="HASTA LUEGO">Probar</button></td></tr>
+<tr><td><strong>BUENA SUERTE</strong></td><td><code>-... ..- . -. .- / ... ..- . .-. - .</code></td><td><button type="button" data-copy-text="-... ..- . -. .- / ... ..- . .-. - .">Copiar</button> <button type="button" data-example="BUENA SUERTE">Probar</button></td></tr>
+<tr><td><strong>FELIZ NAVIDAD</strong></td><td><code>..-. . .-.. .. --.. / -. .- ...- .. -.. .- -..</code></td><td><button type="button" data-copy-text="..-. . .-.. .. --.. / -. .- ...- .. -.. .- -..">Copiar</button> <button type="button" data-example="FELIZ NAVIDAD">Probar</button></td></tr>
+</tbody>
+</table>
+
+<h2>Aprende Morse de oído: el juego de adivinar la letra</h2>
+<p>Los operadores de verdad no memorizan puntos y rayas con los ojos: <strong>aprenden a reconocer el sonido</strong>. Este juego te entrena igual: escucha una letra y adivina cuál es. Empieza con las fáciles (E es un solo punto, T una sola raya) y ve subiendo.</p>
+<div class="quiz-box">
+  <p><strong>¿Qué letra suena?</strong> <span id="quiz-score">Aciertos: 0 de 0</span></p>
+  <div class="quiz-opts" id="quiz-options"></div>
+  <p id="quiz-msg">Pulsa «Nueva letra» para empezar: sonará una letra en código Morse.</p>
+  <div class="conv-row">
+    <button type="button" id="quiz-new">Nueva letra</button>
+    <button type="button" id="quiz-replay" class="alt">Escuchar de nuevo</button>
+  </div>
+</div>
+
+<h2>Tabla del alfabeto en código Morse (A–Z con Ñ)</h2>
+<p>El alfabeto Morse internacional completo: 27 letras, incluida la Ñ (<code>--.--</code>), que muchos traductores olvidan. Pulsa «Escuchar» en cualquier fila para oír esa letra:</p>
+<table>
+<thead><tr><th>Letra</th><th>Código Morse</th><th></th><th></th></tr></thead>
+<tbody>
+<tr><td><strong>A</strong></td><td><code>.-</code></td><td></td><td><button type="button" data-play=".-" title="Escuchar A">Escuchar</button></td></tr>
+<tr><td><strong>B</strong></td><td><code>-...</code></td><td></td><td><button type="button" data-play="-..." title="Escuchar B">Escuchar</button></td></tr>
+<tr><td><strong>C</strong></td><td><code>-.-.</code></td><td></td><td><button type="button" data-play="-.-." title="Escuchar C">Escuchar</button></td></tr>
+<tr><td><strong>D</strong></td><td><code>-..</code></td><td></td><td><button type="button" data-play="-.." title="Escuchar D">Escuchar</button></td></tr>
+<tr><td><strong>E</strong></td><td><code>.</code></td><td></td><td><button type="button" data-play="." title="Escuchar E">Escuchar</button></td></tr>
+<tr><td><strong>F</strong></td><td><code>..-.</code></td><td></td><td><button type="button" data-play="..-." title="Escuchar F">Escuchar</button></td></tr>
+<tr><td><strong>G</strong></td><td><code>--.</code></td><td></td><td><button type="button" data-play="--." title="Escuchar G">Escuchar</button></td></tr>
+<tr><td><strong>H</strong></td><td><code>....</code></td><td></td><td><button type="button" data-play="...." title="Escuchar H">Escuchar</button></td></tr>
+<tr><td><strong>I</strong></td><td><code>..</code></td><td></td><td><button type="button" data-play=".." title="Escuchar I">Escuchar</button></td></tr>
+<tr><td><strong>J</strong></td><td><code>.---</code></td><td></td><td><button type="button" data-play=".---" title="Escuchar J">Escuchar</button></td></tr>
+<tr><td><strong>K</strong></td><td><code>-.-</code></td><td></td><td><button type="button" data-play="-.-" title="Escuchar K">Escuchar</button></td></tr>
+<tr><td><strong>L</strong></td><td><code>.-..</code></td><td></td><td><button type="button" data-play=".-.." title="Escuchar L">Escuchar</button></td></tr>
+<tr><td><strong>M</strong></td><td><code>--</code></td><td></td><td><button type="button" data-play="--" title="Escuchar M">Escuchar</button></td></tr>
+<tr><td><strong>N</strong></td><td><code>-.</code></td><td></td><td><button type="button" data-play="-." title="Escuchar N">Escuchar</button></td></tr>
+<tr><td><strong>Ñ</strong></td><td><code>--.--</code></td><td></td><td><button type="button" data-play="--.--" title="Escuchar Ñ">Escuchar</button></td></tr>
+<tr><td><strong>O</strong></td><td><code>---</code></td><td></td><td><button type="button" data-play="---" title="Escuchar O">Escuchar</button></td></tr>
+<tr><td><strong>P</strong></td><td><code>.--.</code></td><td></td><td><button type="button" data-play=".--." title="Escuchar P">Escuchar</button></td></tr>
+<tr><td><strong>Q</strong></td><td><code>--.-</code></td><td></td><td><button type="button" data-play="--.-" title="Escuchar Q">Escuchar</button></td></tr>
+<tr><td><strong>R</strong></td><td><code>.-.</code></td><td></td><td><button type="button" data-play=".-." title="Escuchar R">Escuchar</button></td></tr>
+<tr><td><strong>S</strong></td><td><code>...</code></td><td></td><td><button type="button" data-play="..." title="Escuchar S">Escuchar</button></td></tr>
+<tr><td><strong>T</strong></td><td><code>-</code></td><td></td><td><button type="button" data-play="-" title="Escuchar T">Escuchar</button></td></tr>
+<tr><td><strong>U</strong></td><td><code>..-</code></td><td></td><td><button type="button" data-play="..-" title="Escuchar U">Escuchar</button></td></tr>
+<tr><td><strong>V</strong></td><td><code>...-</code></td><td></td><td><button type="button" data-play="...-" title="Escuchar V">Escuchar</button></td></tr>
+<tr><td><strong>W</strong></td><td><code>.--</code></td><td></td><td><button type="button" data-play=".--" title="Escuchar W">Escuchar</button></td></tr>
+<tr><td><strong>X</strong></td><td><code>-..-</code></td><td></td><td><button type="button" data-play="-..-" title="Escuchar X">Escuchar</button></td></tr>
+<tr><td><strong>Y</strong></td><td><code>-.--</code></td><td></td><td><button type="button" data-play="-.--" title="Escuchar Y">Escuchar</button></td></tr>
+<tr><td><strong>Z</strong></td><td><code>--..</code></td><td></td><td><button type="button" data-play="--.." title="Escuchar Z">Escuchar</button></td></tr>
+</tbody>
+</table>
+
+<h2>Números en código Morse (0–9)</h2>
+<p>Los números siguen un patrón muy ordenado: cada cifra tiene exactamente cinco señales, y el número de puntos baja de 5 a 0 mientras suben las rayas. El 1 es <code>.----</code> (un punto y cuatro rayas) y el 0 es <code>-----</code> (cinco rayas):</p>
+<table>
+<thead><tr><th>Número</th><th>Código Morse</th><th></th><th></th></tr></thead>
+<tbody>
+<tr><td><strong>0</strong></td><td><code>-----</code></td><td></td><td><button type="button" data-play="-----" title="Escuchar 0">Escuchar</button></td></tr>
+<tr><td><strong>1</strong></td><td><code>.----</code></td><td></td><td><button type="button" data-play=".----" title="Escuchar 1">Escuchar</button></td></tr>
+<tr><td><strong>2</strong></td><td><code>..---</code></td><td></td><td><button type="button" data-play="..---" title="Escuchar 2">Escuchar</button></td></tr>
+<tr><td><strong>3</strong></td><td><code>...--</code></td><td></td><td><button type="button" data-play="...--" title="Escuchar 3">Escuchar</button></td></tr>
+<tr><td><strong>4</strong></td><td><code>....-</code></td><td></td><td><button type="button" data-play="....-" title="Escuchar 4">Escuchar</button></td></tr>
+<tr><td><strong>5</strong></td><td><code>.....</code></td><td></td><td><button type="button" data-play="....." title="Escuchar 5">Escuchar</button></td></tr>
+<tr><td><strong>6</strong></td><td><code>-....</code></td><td></td><td><button type="button" data-play="-...." title="Escuchar 6">Escuchar</button></td></tr>
+<tr><td><strong>7</strong></td><td><code>--...</code></td><td></td><td><button type="button" data-play="--..." title="Escuchar 7">Escuchar</button></td></tr>
+<tr><td><strong>8</strong></td><td><code>---..</code></td><td></td><td><button type="button" data-play="---.." title="Escuchar 8">Escuchar</button></td></tr>
+<tr><td><strong>9</strong></td><td><code>----.</code></td><td></td><td><button type="button" data-play="----." title="Escuchar 9">Escuchar</button></td></tr>
+</tbody>
+</table>
+
+<h2>Signos de puntuación en código Morse</h2>
+<p>Estos 20 signos son los que entiende el traductor. Los más útiles en mensajes: el punto (<code>.-.-.-</code>), la coma (<code>--..--</code>), la interrogación (<code>..--..</code>) y la exclamación (<code>-.-.--</code>). En español, la interrogación y la exclamación de apertura también tienen su código:</p>
+<table>
+<thead><tr><th>Signo</th><th>Código Morse</th><th>Nombre</th><th></th></tr></thead>
+<tbody>
+<tr><td><strong>.</strong></td><td><code>.-.-.-</code></td><td>Punto</td><td><button type="button" data-play=".-.-.-" title="Escuchar .">Escuchar</button></td></tr>
+<tr><td><strong>,</strong></td><td><code>--..--</code></td><td>Coma</td><td><button type="button" data-play="--..--" title="Escuchar ,">Escuchar</button></td></tr>
+<tr><td><strong>?</strong></td><td><code>..--..</code></td><td>Interrogación</td><td><button type="button" data-play="..--.." title="Escuchar ?">Escuchar</button></td></tr>
+<tr><td><strong>&#x27;</strong></td><td><code>.----.</code></td><td>Apóstrofo</td><td><button type="button" data-play=".----." title="Escuchar &#x27;">Escuchar</button></td></tr>
+<tr><td><strong>!</strong></td><td><code>-.-.--</code></td><td>Exclamación</td><td><button type="button" data-play="-.-.--" title="Escuchar !">Escuchar</button></td></tr>
+<tr><td><strong>/</strong></td><td><code>-..-.</code></td><td>Barra</td><td><button type="button" data-play="-..-." title="Escuchar /">Escuchar</button></td></tr>
+<tr><td><strong>(</strong></td><td><code>-.--.</code></td><td>Paréntesis de apertura</td><td><button type="button" data-play="-.--." title="Escuchar (">Escuchar</button></td></tr>
+<tr><td><strong>)</strong></td><td><code>-.--.-</code></td><td>Paréntesis de cierre</td><td><button type="button" data-play="-.--.-" title="Escuchar )">Escuchar</button></td></tr>
+<tr><td><strong>&amp;</strong></td><td><code>.-...</code></td><td>Y comercial</td><td><button type="button" data-play=".-..." title="Escuchar &amp;">Escuchar</button></td></tr>
+<tr><td><strong>:</strong></td><td><code>---...</code></td><td>Dos puntos</td><td><button type="button" data-play="---..." title="Escuchar :">Escuchar</button></td></tr>
+<tr><td><strong>;</strong></td><td><code>-.-.-.</code></td><td>Punto y coma</td><td><button type="button" data-play="-.-.-." title="Escuchar ;">Escuchar</button></td></tr>
+<tr><td><strong>=</strong></td><td><code>-...-</code></td><td>Igual</td><td><button type="button" data-play="-...-" title="Escuchar =">Escuchar</button></td></tr>
+<tr><td><strong>+</strong></td><td><code>.-.-.</code></td><td>Más</td><td><button type="button" data-play=".-.-." title="Escuchar +">Escuchar</button></td></tr>
+<tr><td><strong>-</strong></td><td><code>-....-</code></td><td>Guion</td><td><button type="button" data-play="-....-" title="Escuchar -">Escuchar</button></td></tr>
+<tr><td><strong>_</strong></td><td><code>..--.-</code></td><td>Guion bajo</td><td><button type="button" data-play="..--.-" title="Escuchar _">Escuchar</button></td></tr>
+<tr><td><strong>&quot;</strong></td><td><code>.-..-.</code></td><td>Comillas</td><td><button type="button" data-play=".-..-." title="Escuchar &quot;">Escuchar</button></td></tr>
+<tr><td><strong>$</strong></td><td><code>...-..-</code></td><td>Dólar</td><td><button type="button" data-play="...-..-" title="Escuchar $">Escuchar</button></td></tr>
+<tr><td><strong>@</strong></td><td><code>.--.-.</code></td><td>Arroba</td><td><button type="button" data-play=".--.-." title="Escuchar @">Escuchar</button></td></tr>
+<tr><td><strong>¿</strong></td><td><code>..-..-</code></td><td>Interrogación de apertura</td><td><button type="button" data-play="..-..-" title="Escuchar ¿">Escuchar</button></td></tr>
+<tr><td><strong>¡</strong></td><td><code>--...-</code></td><td>Exclamación de apertura</td><td><button type="button" data-play="--...-" title="Escuchar ¡">Escuchar</button></td></tr>
+</tbody>
+</table>
+
+<h2>Señales especiales: los prosignos</h2>
+<p>Además de letras y números, el Morse tiene señales de procedimiento — códigos que no son letras, sino órdenes cortas entre operadores. Estas 8 son las que más se ven:</p>
+<table>
+<thead><tr><th>Señal</th><th>Código</th><th>Significado</th><th></th></tr></thead>
+<tbody>
+<tr><td><strong>SOS</strong></td><td><code>...---...</code></td><td>Señal internacional de socorro</td><td></td></tr>
+<tr><td><strong>Error</strong></td><td><code>........</code></td><td>Se equivoca: repite el mensaje</td><td></td></tr>
+<tr><td><strong>Fin de mensaje (AR)</strong></td><td><code>.-.-.</code></td><td>El mensaje terminó</td><td></td></tr>
+<tr><td><strong>Fin de transmisión (SK)</strong></td><td><code>...-.-</code></td><td>Cierre de la comunicación</td><td></td></tr>
+<tr><td><strong>Espera (AS)</strong></td><td><code>.-...</code></td><td>Espera un momento</td><td></td></tr>
+<tr><td><strong>Invitación a transmitir (K)</strong></td><td><code>-.-</code></td><td>Te toca transmitir</td><td></td></tr>
+<tr><td><strong>Entendido (SN)</strong></td><td><code>...-.</code></td><td>Mensaje recibido y comprendido</td><td></td></tr>
+<tr><td><strong>Pausa (BT)</strong></td><td><code>-...-</code></td><td>Separación entre partes del mensaje</td><td></td></tr>
+</tbody>
+</table>
+<p>El más famoso, SOS (<code>...---...</code>), se escribe sin pausas entre las letras, como una sola señal continua: por eso suena tan distinto a cualquier otra cosa.</p>
+
+<h2>Las reglas de tiempo del código Morse</h2>
+<p>El Morse no es solo «punto y raya»: es un ritmo. Estas son las cinco reglas oficiales (norma internacional ITU):</p>
+<table>
+<thead><tr><th>Elemento</th><th>Duración</th><th>Ejemplo a 20 PPM</th></tr></thead>
+<tbody>
+<tr><td>Punto (dit)</td><td>1 unidad</td><td>60 ms</td></tr>
+<tr><td>Raya (dah)</td><td>3 unidades</td><td>180 ms</td></tr>
+<tr><td>Pausa entre símbolos de una letra</td><td>1 unidad</td><td>60 ms</td></tr>
+<tr><td>Pausa entre letras</td><td>3 unidades</td><td>180 ms</td></tr>
+<tr><td>Pausa entre palabras</td><td>7 unidades</td><td>420 ms</td></tr>
+</tbody>
+</table>
+<p>La velocidad se mide en palabras por minuto (PPM), tomando como referencia la palabra PARIS, que dura exactamente 50 unidades. A 20 PPM, una unidad son 60 milisegundos (1200 ÷ 20). Este traductor aplica estas reglas al milisegundo, tanto en el sonido como en el archivo WAV que descargas: lo que oyes aquí es lo que oiría un operador de verdad.</p>
+
+<h2>Un poco de historia: del telégrafo al SOS</h2>
+<p>En 1844 se envió el primer mensaje telegráfico de la historia entre Washington y Baltimore: «What hath God wrought» («Lo que Dios ha creado»). Durante casi un siglo, el Morse fue la forma más rápida de comunicarse a distancia: noticias, partes de guerra, cotizaciones de bolsa y mensajes personales viajaban en puntos y rayas por cables que cruzaban océanos.</p>
+<p>En 1906 se adoptó SOS como señal internacional de socorro, y el Titanic la usó en 1912. Con la llegada del teléfono, la radio por voz y luego internet, el telégrafo fue desapareciendo — el último telegrama comercial se envió en 2013 — pero el código sobrevivió como afición, como herramienta de emergencia y como cultura: aparece en películas, videojuegos, acertijos y hasta en tonos de llamada.</p>
+
+<h2>Cómo aprender código Morse en 5 pasos</h2>
+<p><strong>1. Aprende de oído, no con los ojos.</strong> No memorices «A es punto-raya»: escucha el ritmo de la A hasta reconocerlo como un sonido único. El juego de esta página está hecho justo para eso.</p>
+<p><strong>2. Empieza por las fáciles.</strong> E (<code>.</code>) y T (<code>-</code>) son un solo golpe; I (<code>..</code>) y M (<code>--</code>) dos; S (<code>...</code>) y O (<code>---</code>) tres. Con esas seis ya puedes formar SOS.</p>
+<p><strong>3. Practica 10 minutos al día.</strong> Diez minutos diarios con el juego valen más que una hora un solo día: el oído necesita repetición espaciada.</p>
+<p><strong>4. Sube la velocidad poco a poco.</strong> Empieza a 10 PPM y sube 2 PPM cada vez que aciertes 9 de 10 letras seguidas. Si empiezas demasiado rápido, el cerebro intenta contar puntos y rayas en vez de reconocer el sonido.</p>
+<p><strong>5. Escribe tus propios mensajes.</strong> Traduce tu nombre, un «te quiero» o la lista de la compra y escúchalos. Cuando un mensaje tuyo suene familiar, ya estás pensando en Morse.</p>
+
+<h2 id="faq">Preguntas frecuentes</h2>
+    <details>
+      <summary>¿Cómo se escribe SOS en código Morse?</summary>
+      <p>SOS en código Morse es <code>... --- ...</code>: tres puntos, tres rayas y tres puntos. Es la señal internacional de socorro, elegida en 1906 porque es corta, rítmica e inconfundible, no porque las letras formen unas siglas. Escríbela en el traductor de arriba y pulsa «Reproducir» para oír su ritmo exacto.</p>
+    </details>
+    <details>
+      <summary>¿Cuánto dura un punto y cuánto dura una raya?</summary>
+      <p>Un punto (dit) dura 1 unidad de tiempo y una raya (dah) dura 3 unidades. Entre los símbolos de una misma letra hay una pausa de 1 unidad, entre letras de 3 unidades y entre palabras de 7. A 20 palabras por minuto (PPM), una unidad son 60 milisegundos; este traductor usa esa regla estándar y te deja cambiar la velocidad de 5 a 30 PPM.</p>
+    </details>
+    <details>
+      <summary>¿La Ñ tiene código Morse?</summary>
+      <p>Sí: la Ñ es <code>--.--</code> y está en la tabla completa de esta página. Las vocales acentuadas no tienen código propio: se escriben sin tilde, así que Á se traduce como A (<code>.-</code>), É como E (<code>.</code>) y así con todas. El traductor hace ese cambio solo.</p>
+    </details>
+    <details>
+      <summary>¿Cómo separo las letras y las palabras en código Morse?</summary>
+      <p>Las letras de una palabra se separan con un espacio y las palabras con una barra (/). Por ejemplo, HOLA MUNDO es <code>.... --- .-.. .- / -- ..- -. -.. ---</code>. Sin esa separación, el código no se puede descifrar: <code>....</code> es la H, pero sin espacios no sabrías dónde termina una letra y empieza otra.</p>
+    </details>
+    <details>
+      <summary>¿Cómo descifro código Morse a texto?</summary>
+      <p>Pulsa «Morse → Texto», pega los puntos y las rayas en el cuadro (un espacio entre letras, / entre palabras) y la traducción aparece al instante. También puedes escribir el código a mano con los botones de punto y raya, o con la tecla de telégrafo: una pulsación corta es un punto y una larga es una raya. Si un grupo no corresponde a ningún carácter, verás un «?» en su lugar.</p>
+    </details>
+    <details>
+      <summary>¿Puedo escuchar el código Morse con sonido real?</summary>
+      <p>Sí: pulsa «Reproducir sonido» y oirás los pitidos con la cadencia auténtica (raya = 3 veces un punto), mientras la lámpara parpadea al ritmo de la señal. Puedes cambiar la velocidad (5–30 PPM) y el tono (400–1000 Hz). Funciona en el móvil y en el ordenador, y con «Descargar .wav» guardas el audio para practicar sin conexión.</p>
+    </details>
+    <details>
+      <summary>¿Todavía se usa el código Morse hoy en día?</summary>
+      <p>Sí. Lo usan las balizas de aviación (cada aeropuerto emite su identificador en Morse), los radioaficionados, algunos servicios militares y de emergencias, y millones de personas lo aprenden en los scouts, para resolver acertijos y juegos de escape, o para enviar mensajes secretos entre amigos.</p>
+    </details>
+    <details>
+      <summary>¿Puedo descargar el resultado?</summary>
+      <p>Sí, de dos formas: «Descargar .txt» guarda el texto o el código Morse en un archivo de texto, y «Descargar .wav» guarda el sonido real de tu mensaje en audio, con la velocidad y el tono que hayas elegido. Todo se genera en tu navegador: nada se sube a ningún servidor.</p>
+    </details>
+
+<p class="crosslinks">Mensajes secretos y símbolos: <a href="simbolos-aesthetic.html">símbolos aesthetic</a> para decorar tus mensajes · <a href="letras-para-whatsapp.html">letras para WhatsApp</a> · <a href="decorador-de-texto.html">decorador de texto</a> · <a href="simbolos-para-copiar-y-pegar.html">símbolos para copiar y pegar</a>.</p>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    © <span id="year"></span> Generador de Letras Cursivas · traductor de código morse
+    <div class="footer-links">
+      <a href="/">Letras Cursivas</a>
+      <a href="letras-goticas.html">Letras Góticas</a>
+      <a href="letras-goticas-cursivas.html">Letras Góticas Cursivas</a>
+      <a href="letra-bonita.html">Letras Bonitas</a>
+      <a href="fuentes-de-letras.html">Fuentes de Letras</a>
+      <a href="nombres-para-free-fire.html">Nombres Free Fire</a>
+      <a href="simbolos-para-copiar-y-pegar.html">Símbolos</a>
+      <a href="/#como-usar">Cómo usar</a>
+      <a href="/#faq">Preguntas</a>
+      <a href="letras-cholas.html">Letras Cholas</a>
+      <a href="letras-chidas.html">Letras Chidas</a>
+      <a href="letras-pequenas.html">Letras Pequeñas</a>
+      <a href="letras-para-instagram.html">Letras para Instagram</a>
+      <a href="numeros-a-letras.html">Números a Letras</a>
+      <a href="letras-en-negrita.html">Letras en Negrita</a>
+      <a href="letra-burbujas.html">Letra Burbujas</a>
+      <a href="letras-para-whatsapp.html">Letras para WhatsApp</a>
+      <a href="letras-para-facebook.html">Letras para Facebook</a>
+      <a href="letras-para-free-fire.html">Letras para Free Fire</a>
+      <a href="decorador-de-texto.html">Decorador de Texto</a>
+      <a href="letras-graffiti.html">Letras Graffiti</a>
+      <a href="letras-para-tatuajes.html">Letras para Tatuajes</a>
+      <a href="letras-para-tiktok.html">Letras para TikTok</a>
+      <a href="letras-para-twitter.html">Letras para Twitter</a>
+      <a href="letras-raras.html">Letras Raras</a>
+      <a href="letras-japonesas.html">Letras Japonesas</a>
+      <a href="letras-invisibles.html">Letras Invisibles</a>
+      <a href="mayusculas-a-minusculas.html">Mayúsculas a Minúsculas</a>
+      <a href="ejercicios-en-letra-cursiva.html">Ejercicios en Letra Cursiva</a>
+      <a href="como-tener-letra-bonita.html">Cómo Tener Letra Bonita</a>
+      <a href="palabras-con-emojis.html">Palabras con Emojis</a>
+      <a href="simbolos-aesthetic.html">Símbolos Aesthetic</a>
+      <a href="codigo-morse.html">Código Morse</a>
+      <a href="blog/como-poner-letras-bonitas-en-redes-sociales/generador-de-fuentes-de-letras.html">Blog: Letras Bonitas en Redes Sociales</a>       <a href="privacy.html">Política de Privacidad</a>
+      <a href="contact.html">Contacto</a>
+      <a href="disclaimer.html">Aviso Legal</a>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" class="toast"><i data-lucide="check"></i><span>¡Copiado!</span></div>
+
+<script>
+// morse_logic.js — pure Morse logic for letrascursivas.es/codigo-morse.html
+// No DOM here: safe to require() in node for tests, inlined in the page otherwise.
+(function (root) {
+  'use strict';
+
+  // International Morse code. Ñ included (--.--), as Spanish users expect.
+  var MORSE = {
+    'A': '.-', 'B': '-...', 'C': '-.-.', 'D': '-..', 'E': '.', 'F': '..-.',
+    'G': '--.', 'H': '....', 'I': '..', 'J': '.---', 'K': '-.-', 'L': '.-..',
+    'M': '--', 'N': '-.', '\u00d1': '--.--', 'O': '---', 'P': '.--.',
+    'Q': '--.-', 'R': '.-.', 'S': '...', 'T': '-', 'U': '..-', 'V': '...-',
+    'W': '.--', 'X': '-..-', 'Y': '-.--', 'Z': '--..',
+    '0': '-----', '1': '.----', '2': '..---', '3': '...--', '4': '....-',
+    '5': '.....', '6': '-....', '7': '--...', '8': '---..', '9': '----.',
+    '.': '.-.-.-', ',': '--..--', '?': '..--..', "'": '.----.', '!': '-.-.--',
+    '/': '-..-.', '(': '-.--.', ')': '-.--.-', '&': '.-...', ':': '---...',
+    ';': '-.-.-.', '=': '-...-', '+': '.-.-.', '-': '-....-', '_': '..--.-',
+    '"': '.-..-.', '$': '...-..-', '@': '.--.-.', '\u00bf': '..-..-',
+    '\u00a1': '--...-'
+  };
+
+  // Prosigns (procedural signals) — shown in the table, SOS also decodes.
+  var PROSIGNS = {
+    '...---...': 'SOS — señal de socorro',
+    '........': 'Error — repite el mensaje',
+    '.-.-.': 'Fin de mensaje (AR)',
+    '...-.-': 'Fin de transmisión (SK)',
+    '.-...': 'Espera (AS)',
+    '-.-': 'Invitación a transmitir (K)',
+    '...-.': 'Entendido (SN)',
+    '-...-': 'Pausa / separación (BT)'
+  };
+
+  var REVERSE = {};
+  Object.keys(MORSE).forEach(function (c) { REVERSE[MORSE[c]] = c; });
+  REVERSE['...---...'] = 'SOS';
+
+  // Accented vowels lose the accent in Morse (Á → A); Ç → C; Ñ is kept.
+  var ACCENTS = {
+    '\u00c1': 'A', '\u00c0': 'A', '\u00c4': 'A', '\u00c2': 'A',
+    '\u00c9': 'E', '\u00c8': 'E', '\u00cb': 'E', '\u00ca': 'E',
+    '\u00cd': 'I', '\u00cc': 'I', '\u00cf': 'I', '\u00ce': 'I',
+    '\u00d3': 'O', '\u00d2': 'O', '\u00d6': 'O', '\u00d4': 'O',
+    '\u00da': 'U', '\u00d9': 'U', '\u00dc': 'U', '\u00db': 'U',
+    '\u00c7': 'C'
+  };
+
+  function normalizeChar(ch) {
+    var up = ch.toUpperCase();
+    return ACCENTS[up] || up;
+  }
+
+  // Text -> Morse. Letters joined by one space, words by " / ".
+  // Characters with no code become "#".
+  function encode(text) {
+    var words = String(text).trim().split(/\s+/).filter(Boolean);
+    return words.map(function (w) {
+      var letters = [];
+      for (var i = 0; i < w.length; i++) {
+        var ch = normalizeChar(w[i]);
+        letters.push(MORSE[ch] || '#');
+      }
+      return letters.join(' ');
+    }).join(' / ');
+  }
+
+  // Morse -> text. Tokens split on spaces; " / " marks word breaks.
+  // Unknown tokens become "?". "...---..." decodes as SOS.
+  function decode(morse) {
+    var words = String(morse).trim().split(/\s*\/\s*/).filter(function (w) { return w.trim() !== ''; });
+    return words.map(function (w) {
+      return w.trim().split(/\s+/).map(function (tok) {
+        return REVERSE[tok] || '?';
+      }).join('');
+    }).join(' ');
+  }
+
+  // One time unit in ms at a given speed (PARIS standard: 1200 / WPM).
+  function unitMs(wpm) { return 1200 / wpm; }
+
+  // Beep schedule for a Morse string: [{start, end}] in ms, plus total ms.
+  // dot = 1 unit, dash = 3 units, gap after a symbol = 1 unit,
+  // gap after a letter = 3 units, gap after a word = 7 units.
+  function morseEvents(morse, wpm) {
+    var u = unitMs(wpm);
+    var beeps = [];
+    var t = 0;
+    var words = String(morse).trim().split(/\s*\/\s*/).filter(Boolean);
+    words.forEach(function (word, wi) {
+      var letters = word.trim().split(/\s+/).filter(Boolean);
+      letters.forEach(function (letter, li) {
+        for (var i = 0; i < letter.length; i++) {
+          var dur = letter[i] === '-' ? 3 * u : u;
+          beeps.push({ start: t, end: t + dur });
+          t += dur + u; // 1-unit gap after every symbol
+        }
+        t += 2 * u; // letter gap is 3 units total (1 already added)
+      });
+      if (wi < words.length - 1) t += 4 * u; // word gap is 7 units total (3 already added)
+    });
+    return { beeps: beeps, totalMs: t, unitMs: u };
+  }
+
+  // Synthesise a 16-bit mono WAV (8 kHz) of a Morse string. Pure function.
+  function morseToWav(morse, wpm, freq, sampleRate) {
+    sampleRate = sampleRate || 8000;
+    freq = freq || 600;
+    var ev = morseEvents(morse, wpm);
+    var totalSamples = Math.max(1, Math.ceil(ev.totalMs / 1000 * sampleRate));
+    var data = new Int16Array(totalSamples);
+    var fade = Math.max(1, Math.round(0.004 * sampleRate)); // 4 ms click-free edges
+    ev.beeps.forEach(function (b) {
+      var s0 = Math.round(b.start / 1000 * sampleRate);
+      var s1 = Math.round(b.end / 1000 * sampleRate);
+      for (var s = s0; s < s1 && s < totalSamples; s++) {
+        var env = 1;
+        var into = s - s0, fromEnd = s1 - s;
+        if (into < fade) env = into / fade;
+        else if (fromEnd < fade) env = fromEnd / fade;
+        var v = Math.sin(2 * Math.PI * freq * (s / sampleRate)) * 0.5 * env;
+        data[s] = Math.round(v * 32767);
+      }
+    });
+    var buf = new ArrayBuffer(44 + data.length * 2);
+    var dv = new DataView(buf);
+    function wstr(off, s) { for (var i = 0; i < s.length; i++) dv.setUint8(off + i, s.charCodeAt(i)); }
+    wstr(0, 'RIFF');
+    dv.setUint32(4, 36 + data.length * 2, true);
+    wstr(8, 'WAVE');
+    wstr(12, 'fmt ');
+    dv.setUint32(16, 16, true);
+    dv.setUint16(20, 1, true); // PCM
+    dv.setUint16(22, 1, true); // mono
+    dv.setUint32(24, sampleRate, true);
+    dv.setUint32(28, sampleRate * 2, true);
+    dv.setUint16(32, 2, true);
+    dv.setUint16(34, 16, true);
+    wstr(36, 'data');
+    dv.setUint32(40, data.length * 2, true);
+    for (var i = 0; i < data.length; i++) dv.setInt16(44 + i * 2, data[i], true);
+    return new Uint8Array(buf);
+  }
+
+  var api = {
+    MORSE: MORSE, PROSIGNS: PROSIGNS, encode: encode, decode: decode,
+    unitMs: unitMs, morseEvents: morseEvents, morseToWav: morseToWav
+  };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  else root.MorseLogic = api;
+})(typeof window !== 'undefined' ? window : globalThis);
+
+</script>
+<script>
+// morse_ui.js — browser wiring for codigo-morse.html (classic script, runs after morse_logic.js)
+(function () {
+  'use strict';
+  var L = window.MorseLogic;
+  if (!L) return;
+
+  function $(id) { return document.getElementById(id); }
+  function on(el, ev, fn) { if (el) el.addEventListener(ev, fn); }
+
+  var input = $('morse-in'), output = $('morse-out'), stats = $('morse-stats');
+  var dirT2M = $('dir-t2m'), dirM2T = $('dir-m2t'), swapBtn = $('btn-swap');
+  var wpmEl = $('morse-wpm'), wpmVal = $('morse-wpm-val');
+  var toneEl = $('morse-tone'), toneVal = $('morse-tone-val');
+  var lamp = $('morse-lamp'), lampState = $('morse-lamp-state');
+  var playBtn = $('btn-play'), stopBtn = $('btn-stop');
+  var direction = 't2m';
+  var audioCtx = null, playToken = 0, activeNodes = [], activeTimers = [];
+
+  function getWpm() { return parseInt(wpmEl.value, 10) || 18; }
+  function getTone() { return parseInt(toneEl.value, 10) || 600; }
+
+  function currentMorse() {
+    if (direction === 't2m') return output.textContent.trim();
+    return input.value.trim();
+  }
+
+  function translate() {
+    var val = input.value;
+    var out = direction === 't2m' ? L.encode(val) : L.decode(val);
+    output.textContent = out || '—';
+    var morse = direction === 't2m' ? out : val;
+    var ev = L.morseEvents(morse || '', getWpm());
+    var words = val.trim() ? val.trim().split(/\s+/).length : 0;
+    stats.textContent = val.length + ' caracteres · ' + words + ' palabras · sonido ≈ ' +
+      (ev.totalMs / 1000).toFixed(1) + ' s a ' + getWpm() + ' PPM';
+  }
+
+  function setDirection(d) {
+    direction = d;
+    dirT2M.classList.toggle('active', d === 't2m');
+    dirM2T.classList.toggle('active', d === 'm2t');
+    input.placeholder = d === 't2m'
+      ? 'Escribe tu mensaje aquí… por ejemplo: HOLA MUNDO'
+      : 'Pega código Morse aquí… por ejemplo: .... --- .-.. .-';
+    var tap = $('tap-row');
+    if (tap) tap.style.display = d === 'm2t' ? 'flex' : 'none';
+    translate();
+  }
+
+  on(dirT2M, 'click', function () { setDirection('t2m'); });
+  on(dirM2T, 'click', function () { setDirection('m2t'); });
+  on(swapBtn, 'click', function () {
+    var morse = direction === 't2m' ? output.textContent : input.value;
+    var text = direction === 't2m' ? input.value : output.textContent;
+    setDirection(direction === 't2m' ? 'm2t' : 't2m');
+    input.value = direction === 'm2t' ? morse : text;
+    translate();
+  });
+  on(input, 'input', translate);
+  on(wpmEl, 'input', function () { wpmVal.textContent = getWpm() + ' PPM'; translate(); });
+  on(toneEl, 'input', function () { toneVal.textContent = getTone() + ' Hz'; });
+
+  function flashLamp(on) {
+    if (!lamp) return;
+    lamp.classList.toggle('on', !!on);
+    if (lampState) lampState.textContent = on ? '● señal' : '○ en espera';
+  }
+
+  function stopAudio() {
+    playToken++;
+    activeTimers.forEach(clearTimeout);
+    activeTimers = [];
+    activeNodes.forEach(function (n) { try { n.stop(); } catch (e) {} try { n.disconnect(); } catch (e2) {} });
+    activeNodes = [];
+    flashLamp(false);
+    if (playBtn) playBtn.disabled = false;
+    if (stopBtn) stopBtn.disabled = true;
+  }
+
+  function playMorse(morse, done) {
+    if (!morse) return;
+    stopAudio();
+    var token = playToken;
+    try {
+      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+    } catch (e) { return; }
+    var ev = L.morseEvents(morse, getWpm());
+    var t0 = audioCtx.currentTime + 0.05;
+    var now = performance.now();
+    ev.beeps.forEach(function (b) {
+      var osc = audioCtx.createOscillator();
+      var gain = audioCtx.createGain();
+      osc.type = 'sine';
+      osc.frequency.value = getTone();
+      gain.gain.setValueAtTime(0.0001, t0 + b.start / 1000);
+      gain.gain.exponentialRampToValueAtTime(0.5, t0 + b.start / 1000 + 0.008);
+      gain.gain.setValueAtTime(0.5, t0 + b.end / 1000 - 0.008);
+      gain.gain.exponentialRampToValueAtTime(0.0001, t0 + b.end / 1000);
+      osc.connect(gain); gain.connect(audioCtx.destination);
+      osc.start(t0 + b.start / 1000);
+      osc.stop(t0 + b.end / 1000 + 0.05);
+      activeNodes.push(osc);
+      activeTimers.push(setTimeout(function () { if (token === playToken) flashLamp(true); }, b.start));
+      activeTimers.push(setTimeout(function () { if (token === playToken) flashLamp(false); }, b.end));
+    });
+    activeTimers.push(setTimeout(function () {
+      if (token !== playToken) return;
+      flashLamp(false);
+      if (playBtn) playBtn.disabled = false;
+      if (stopBtn) stopBtn.disabled = true;
+      if (done) done();
+    }, ev.totalMs + 120));
+    if (playBtn) playBtn.disabled = true;
+    if (stopBtn) stopBtn.disabled = false;
+  }
+
+  on(playBtn, 'click', function () { playMorse(currentMorse()); });
+  on(stopBtn, 'click', stopAudio);
+
+  // Copy buttons (generic, also used by phrase tables)
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-copy-text]');
+    if (b) {
+      var t = b.getAttribute('data-copy-text');
+      copyText(t);
+      var old = b.textContent;
+      b.textContent = '¡Copiado!';
+      setTimeout(function () { b.textContent = old; }, 1400);
+      return;
+    }
+    var p = e.target.closest('[data-play]');
+    if (p) playMorse(p.getAttribute('data-play'));
+    var ex = e.target.closest('[data-example]');
+    if (ex) {
+      setDirection('t2m');
+      input.value = ex.getAttribute('data-example');
+      translate();
+      input.focus();
+    }
+  });
+
+  function copyText(t) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(t).catch(function () { fallbackCopy(t); });
+    } else fallbackCopy(t);
+  }
+  function fallbackCopy(t) {
+    var ta = document.createElement('textarea');
+    ta.value = t; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+
+  on($('btn-copy'), 'click', function () { copyText(output.textContent); });
+  on($('btn-clear'), 'click', function () { input.value = ''; translate(); input.focus(); });
+  on($('btn-txt'), 'click', function () {
+    var blob = new Blob([output.textContent], { type: 'text/plain;charset=utf-8' });
+    downloadBlob(blob, 'codigo-morse.txt');
+  });
+  on($('btn-wav'), 'click', function () {
+    var morse = currentMorse();
+    if (!morse || morse === '—') return;
+    var bytes = L.morseToWav(morse, getWpm(), getTone());
+    var blob = new Blob([bytes], { type: 'audio/wav' });
+    downloadBlob(blob, 'codigo-morse.wav');
+  });
+  function downloadBlob(blob, name) {
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = name;
+    document.body.appendChild(a); a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+  }
+
+  // Tap input (only in Morse -> Texto mode): dot / dash / letter gap / word gap / backspace
+  function tapInsert(s) {
+    if (direction !== 'm2t') setDirection('m2t');
+    input.value += s;
+    translate();
+    input.focus();
+  }
+  on($('tap-dot'), 'click', function () { tapInsert('.'); });
+  on($('tap-dash'), 'click', function () { tapInsert('-'); });
+  on($('tap-letter'), 'click', function () { tapInsert(' '); });
+  on($('tap-word'), 'click', function () { tapInsert(' / '); });
+  on($('tap-back'), 'click', function () {
+    input.value = input.value.slice(0, -1);
+    translate(); input.focus();
+  });
+
+  // Telegraph key: hold short = dot, hold long = dash
+  var keyBtn = $('tap-key'), keyDownAt = 0;
+  if (keyBtn) {
+    keyBtn.addEventListener('mousedown', function (e) { e.preventDefault(); keyDownAt = Date.now(); keyBtn.classList.add('pressed'); });
+    keyBtn.addEventListener('mouseup', function () {
+      keyBtn.classList.remove('pressed');
+      if (!keyDownAt) return;
+      tapInsert(Date.now() - keyDownAt < 200 ? '.' : '-');
+      keyDownAt = 0;
+    });
+    keyBtn.addEventListener('mouseleave', function () { keyBtn.classList.remove('pressed'); keyDownAt = 0; });
+    keyBtn.addEventListener('touchstart', function (e) { e.preventDefault(); keyDownAt = Date.now(); keyBtn.classList.add('pressed'); }, { passive: false });
+    keyBtn.addEventListener('touchend', function (e) {
+      e.preventDefault();
+      keyBtn.classList.remove('pressed');
+      if (!keyDownAt) return;
+      tapInsert(Date.now() - keyDownAt < 200 ? '.' : '-');
+      keyDownAt = 0;
+    }, { passive: false });
+  }
+
+  // Practice game: listen and guess the letter
+  var pool = 'ABCDEFGHIJKLMNÑOPQRSTUVWXYZ0123456789'.split('');
+  var quizChar = null, quizScore = { ok: 0, total: 0 };
+  var quizOpts = $('quiz-options'), quizMsg = $('quiz-msg'), quizScoreEl = $('quiz-score');
+
+  function shuffle(a) {
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+  function newRound() {
+    quizChar = pool[Math.floor(Math.random() * pool.length)];
+    var opts = [quizChar];
+    while (opts.length < 4) {
+      var c = pool[Math.floor(Math.random() * pool.length)];
+      if (opts.indexOf(c) === -1) opts.push(c);
+    }
+    shuffle(opts);
+    quizOpts.innerHTML = '';
+    opts.forEach(function (c) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'quiz-opt';
+      b.textContent = c;
+      b.addEventListener('click', function () { answerQuiz(b, c); });
+      quizOpts.appendChild(b);
+    });
+    quizMsg.textContent = 'Escucha el sonido y elige la letra. ¿Cuál es?';
+    playMorse(L.MORSE[quizChar]);
+  }
+  function answerQuiz(btn, c) {
+    var buttons = quizOpts.querySelectorAll('button');
+    buttons.forEach(function (b) { b.disabled = true; });
+    quizScore.total++;
+    if (c === quizChar) {
+      quizScore.ok++;
+      btn.classList.add('correct');
+      quizMsg.textContent = '¡Correcto! ' + quizChar + ' es ' + L.MORSE[quizChar] + '. Pulsa «Otra letra» para seguir.';
+    } else {
+      btn.classList.add('wrong');
+      buttons.forEach(function (b) { if (b.textContent === quizChar) b.classList.add('correct'); });
+      quizMsg.textContent = 'Era ' + quizChar + ' (' + L.MORSE[quizChar] + '). Escúchala otra vez y prueba con otra letra.';
+    }
+    quizScoreEl.textContent = 'Aciertos: ' + quizScore.ok + ' de ' + quizScore.total;
+  }
+  on($('quiz-new'), 'click', newRound);
+  on($('quiz-replay'), 'click', function () { if (quizChar) playMorse(L.MORSE[quizChar]); });
+
+  // Init: default example visible immediately
+  setDirection('t2m');
+  if (!input.value) input.value = 'HOLA MUNDO';
+  translate();
+})();
+
+</script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
