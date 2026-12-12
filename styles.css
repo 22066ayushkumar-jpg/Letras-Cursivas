@@ -238,3 +238,11 @@ h2[id],section[id]{scroll-margin-top:150px}
 @media (max-width:420px){
   .list.grid{grid-template-columns:minmax(0,1fr)}
 }
+
+/* Category chip nav below the text field (interlinking) */
+.cat-nav{display:flex;gap:8px;overflow-x:auto;padding:12px 2px 4px;scrollbar-width:thin;scrollbar-color:#c4b5fd transparent;-webkit-overflow-scrolling:touch}
+.cat-nav::-webkit-scrollbar{height:4px}
+.cat-nav::-webkit-scrollbar-thumb{background:#c4b5fd;border-radius:2px}
+.cat-chip{flex:0 0 auto;padding:6px 14px;border:1px solid var(--border);border-radius:999px;background:var(--card);color:var(--text);font-size:13.5px;font-weight:500;white-space:nowrap;transition:background .15s,color .15s,border-color .15s}
+.cat-chip:hover{border-color:var(--primary);color:var(--primary)}
+.cat-chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
